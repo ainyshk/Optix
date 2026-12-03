@@ -17,7 +17,7 @@ public class Drive extends Command {
    */
   public Drive() {
     // Use addRequirements() here to declare subsystem dependencies.
-    addRequirements(Robot.wheel);
+    // addRequirements(Robot.wheel);
   }
 
   // Called when the command is initially scheduled.
@@ -29,7 +29,7 @@ public class Drive extends Command {
   // Called every time the scheduler runs while the command is scheduled.
   @Override
   public void execute() {
-    Robot.wheel.setVoltage(5.0);
+    // Robot.wheel.setVoltage(5.0);
   }
 
   // Returns true when the command should end.
